@@ -1,0 +1,488 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>CinePulse — Book Movie Tickets in Pakistan</title>
+<meta name="description" content="Book cinema tickets in Pakistani rupees. Pakistani, Indian and Hollywood movies, showtimes and seat classes." />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400..800&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="grain" aria-hidden="true"></div>
+
+  <header class="site-header">
+    <a class="logo" href="#top">
+      <span class="logo-mark" aria-hidden="true">✦</span>
+      <span class="logo-text">CINE<span class="logo-accent">PULSE</span></span>
+    </a>
+
+    <div class="city-picker">
+      <label class="sr-only" for="citySelect">City</label>
+      <select id="citySelect">
+        <option>Karachi</option>
+        <option>Lahore</option>
+        <option>Islamabad</option>
+        <option>Rawalpindi</option>
+        <option>Faisalabad</option>
+      </select>
+    </div>
+
+    <nav class="site-nav" aria-label="Main">
+      <a href="#movies">Movies</a>
+      <a href="#more">More films</a>
+      <a href="#how">How it works</a>
+      <a href="#faq">FAQ</a>
+    </nav>
+    <a class="btn btn-small btn-solid" href="#movies">Book tickets</a>
+  </header>
+
+  <main id="top">
+    <!-- HERO -->
+    <section class="hero">
+      <div class="hero-glow" aria-hidden="true"></div>
+      <p class="eyebrow">Pakistani · Indian · Hollywood</p>
+      <h1 class="hero-title">
+        Big screen.<br />
+        <span class="highlight">Big nights.</span><br />
+        Book in rupees.
+      </h1>
+      <p class="hero-lede">
+        Every movie showing in your city — Urdu, Hindi and English — with showtimes and
+        seat classes, all priced in Pakistani rupees. Pay with card, JazzCash or Easypaisa.
+      </p>
+
+      <form class="search-bar" id="searchForm" role="search">
+        <label class="sr-only" for="search">Search movies</label>
+        <input id="search" type="search" placeholder="Search movies, actors, cinemas…" autocomplete="off" />
+        <button class="btn btn-solid" type="submit">Search</button>
+      </form>
+
+      <dl class="hero-stats">
+        <div><dt>Movies showing</dt><dd>24</dd></div>
+        <div><dt>Cinemas</dt><dd>38</dd></div>
+        <div><dt>Shows today</dt><dd>196</dd></div>
+        <div><dt>Start from</dt><dd>Rs 1,200</dd></div>
+      </dl>
+    </section>
+
+    <!-- TICKER -->
+    <div class="ticker" aria-hidden="true">
+      <div class="ticker-track" id="tickerTrack">
+        <span>THE LEGEND OF MAULA JATT · URDU</span><span class="dot">✦</span>
+        <span>JAWAN · HINDI</span><span class="dot">✦</span>
+        <span>DUNE: PART TWO · ENGLISH · IMAX</span><span class="dot">✦</span>
+        <span>OPPENHEIMER · ENGLISH · IMAX</span><span class="dot">✦</span>
+        <span>STREE 2 · HINDI</span><span class="dot">✦</span>
+      </div>
+    </div>
+
+    <!-- MOVIES -->
+    <section class="movies" id="movies">
+      <div class="section-head">
+        <h2>Now showing</h2>
+        <p>All prices in Pakistani rupees (Rs). Pick a movie, choose your show and seat class.</p>
+      </div>
+
+      <div class="filters" role="group" aria-label="Filter movies">
+        <button class="chip is-active" data-filter="all">All movies</button>
+        <button class="chip" data-filter="pakistani">Pakistani</button>
+        <button class="chip" data-filter="indian">Indian</button>
+        <button class="chip" data-filter="hollywood">Hollywood</button>
+      </div>
+
+      <div class="movie-grid" id="movieGrid">
+        <!-- 1 -->
+        <article class="movie-card" data-language="pakistani" data-title="The Legend of Maula Jatt" data-genre="Action · Drama" data-language-label="Urdu" data-runtime="2h 33m" data-cert="15+" data-rating="8.1" data-cinema="CinePulse Clifton" data-silver="1200" data-gold="1700" data-recliner="2400">
+          <div class="poster">
+            <span class="poster-badge">Now showing</span>
+            <img src="images/maula-jatt.jpg" alt="The Legend of Maula Jatt film poster" loading="lazy" />
+          </div>
+          <div class="card-body">
+            <div class="card-title-row">
+              <h3>The Legend of Maula Jatt</h3>
+              <span class="rating">★ 8.1</span>
+            </div>
+            <p class="card-meta">Urdu · Action · Drama · 15+ · 2h 33m</p>
+            <ul class="shows">
+              <li>11:30 AM</li><li>3:00 PM</li><li>6:45 PM</li><li>10:15 PM</li>
+            </ul>
+            <div class="card-foot">
+              <span class="price">Rs 1,200 <small>onwards</small></span>
+              <button class="btn btn-small btn-outline open-tickets" type="button">Book</button>
+            </div>
+          </div>
+        </article>
+
+        <!-- 2 -->
+        <article class="movie-card" data-language="pakistani" data-title="Joyland" data-genre="Drama" data-language-label="Urdu" data-runtime="2h 06m" data-cert="15+" data-rating="7.5" data-cinema="CinePulse Gulberg" data-silver="1200" data-gold="1600" data-recliner="2200">
+          <div class="poster">
+            <span class="poster-badge">Now showing</span>
+            <img src="images/joyland.jpg" alt="Joyland film poster" loading="lazy" />
+          </div>
+          <div class="card-body">
+            <div class="card-title-row">
+              <h3>Joyland</h3>
+              <span class="rating">★ 7.5</span>
+            </div>
+            <p class="card-meta">Urdu · Drama · 15+ · 2h 06m</p>
+            <ul class="shows">
+              <li>12:15 PM</li><li>3:45 PM</li><li>7:30 PM</li>
+            </ul>
+            <div class="card-foot">
+              <span class="price">Rs 1,200 <small>onwards</small></span>
+              <button class="btn btn-small btn-outline open-tickets" type="button">Book</button>
+            </div>
+          </div>
+        </article>
+
+        <!-- 3 -->
+        <article class="movie-card" data-language="indian" data-title="Jawan" data-genre="Action · Thriller" data-language-label="Hindi" data-runtime="2h 49m" data-cert="PG-13" data-rating="7.0" data-cinema="CinePulse Dolmen" data-silver="1400" data-gold="1900" data-recliner="2700">
+          <div class="poster">
+            <span class="poster-badge badge-hot">Almost full</span>
+            <img src="images/jawan.jpg" alt="Jawan film poster" loading="lazy" />
+          </div>
+          <div class="card-body">
+            <div class="card-title-row">
+              <h3>Jawan</h3>
+              <span class="rating">★ 7.0</span>
+            </div>
+            <p class="card-meta">Hindi · Action · Thriller · PG-13 · 2h 49m</p>
+            <ul class="shows">
+              <li>12:00 PM</li><li>3:30 PM</li><li>7:00 PM</li><li>10:45 PM</li>
+            </ul>
+            <div class="card-foot">
+              <span class="price">Rs 1,400 <small>onwards</small></span>
+              <button class="btn btn-small btn-outline open-tickets" type="button">Book</button>
+            </div>
+          </div>
+        </article>
+
+        <!-- 4 -->
+        <article class="movie-card" data-language="indian" data-title="Pathaan" data-genre="Action · Spy" data-language-label="Hindi" data-runtime="2h 26m" data-cert="PG-13" data-rating="6.0" data-cinema="CinePulse Emporium" data-silver="1400" data-gold="1900" data-recliner="2700">
+          <div class="poster">
+            <span class="poster-badge">Now showing</span>
+            <img src="images/pathaan.jpg" alt="Pathaan film poster" loading="lazy" />
+          </div>
+          <div class="card-body">
+            <div class="card-title-row">
+              <h3>Pathaan</h3>
+              <span class="rating">★ 6.0</span>
+            </div>
+            <p class="card-meta">Hindi · Action · Spy · PG-13 · 2h 26m</p>
+            <ul class="shows">
+              <li>1:15 PM</li><li>4:45 PM</li><li>8:15 PM</li><li>11:30 PM</li>
+            </ul>
+            <div class="card-foot">
+              <span class="price">Rs 1,400 <small>onwards</small></span>
+              <button class="btn btn-small btn-outline open-tickets" type="button">Book</button>
+            </div>
+          </div>
+        </article>
+
+        <!-- 5 -->
+        <article class="movie-card" data-language="indian" data-title="Stree 2" data-genre="Horror · Comedy" data-language-label="Hindi" data-runtime="2h 29m" data-cert="PG-13" data-rating="6.5" data-cinema="CinePulse Dolmen" data-silver="1400" data-gold="1950" data-recliner="2800">
+          <div class="poster">
+            <span class="poster-badge">Now showing</span>
+            <img src="images/stree2.jpg" alt="Stree 2 film poster" loading="lazy" />
+          </div>
+          <div class="card-body">
+            <div class="card-title-row">
+              <h3>Stree 2</h3>
+              <span class="rating">★ 6.5</span>
+            </div>
+            <p class="card-meta">Hindi · Horror · Comedy · PG-13 · 2h 29m</p>
+            <ul class="shows">
+              <li>12:30 PM</li><li>4:00 PM</li><li>7:45 PM</li><li>11:00 PM</li>
+            </ul>
+            <div class="card-foot">
+              <span class="price">Rs 1,400 <small>onwards</small></span>
+              <button class="btn btn-small btn-outline open-tickets" type="button">Book</button>
+            </div>
+          </div>
+        </article>
+
+        <!-- 6 -->
+        <article class="movie-card" data-language="indian" data-title="Kalki 2898 AD" data-genre="Sci-Fi · Epic" data-language-label="Telugu / Hindi" data-runtime="3h 01m" data-cert="PG-13" data-rating="7.0" data-cinema="CinePulse IMAX" data-silver="1600" data-gold="2200" data-recliner="3000">
+          <div class="poster">
+            <span class="poster-badge badge-alt">IMAX</span>
+            <img src="images/kalki.jpg" alt="Kalki 2898 AD film poster" loading="lazy" />
+          </div>
+          <div class="card-body">
+            <div class="card-title-row">
+              <h3>Kalki 2898 AD</h3>
+              <span class="rating">★ 7.0</span>
+            </div>
+            <p class="card-meta">Telugu / Hindi · Sci-Fi · Epic · PG-13 · 3h 01m</p>
+            <ul class="shows">
+              <li>11:00 AM</li><li>3:15 PM</li><li>7:30 PM</li><li>11:00 PM</li>
+            </ul>
+            <div class="card-foot">
+              <span class="price">Rs 1,600 <small>onwards</small></span>
+              <button class="btn btn-small btn-outline open-tickets" type="button">Book</button>
+            </div>
+          </div>
+        </article>
+
+        <!-- 7 -->
+        <article class="movie-card" data-language="hollywood" data-title="Dune: Part Two" data-genre="Sci-Fi · Adventure" data-language-label="English" data-runtime="2h 46m" data-cert="PG-13" data-rating="8.5" data-cinema="CinePulse IMAX" data-silver="2200" data-gold="2900" data-recliner="3800">
+          <div class="poster">
+            <span class="poster-badge badge-alt">IMAX</span>
+            <img src="images/dune2.jpg" alt="Dune: Part Two film poster" loading="lazy" />
+          </div>
+          <div class="card-body">
+            <div class="card-title-row">
+              <h3>Dune: Part Two</h3>
+              <span class="rating">★ 8.5</span>
+            </div>
+            <p class="card-meta">English · Sci-Fi · Adventure · PG-13 · 2h 46m</p>
+            <ul class="shows">
+              <li>1:00 PM</li><li>4:30 PM</li><li>8:00 PM</li><li>11:15 PM</li>
+            </ul>
+            <div class="card-foot">
+              <span class="price">Rs 2,200 <small>onwards</small></span>
+              <button class="btn btn-small btn-outline open-tickets" type="button">Book</button>
+            </div>
+          </div>
+        </article>
+
+        <!-- 8 -->
+        <article class="movie-card" data-language="hollywood" data-title="Oppenheimer" data-genre="Drama · Biopic" data-language-label="English" data-runtime="3h 00m" data-cert="15+" data-rating="8.3" data-cinema="CinePulse IMAX" data-silver="2200" data-gold="2900" data-recliner="3800">
+          <div class="poster">
+            <span class="poster-badge badge-hot">Limited shows</span>
+            <img src="images/oppenheimer.jpg" alt="Oppenheimer film poster" loading="lazy" />
+          </div>
+          <div class="card-body">
+            <div class="card-title-row">
+              <h3>Oppenheimer</h3>
+              <span class="rating">★ 8.3</span>
+            </div>
+            <p class="card-meta">English · Drama · Biopic · 15+ · 3h 00m</p>
+            <ul class="shows">
+              <li>2:30 PM</li><li>6:15 PM</li><li>9:45 PM</li>
+            </ul>
+            <div class="card-foot">
+              <span class="price">Rs 2,200 <small>onwards</small></span>
+              <button class="btn btn-small btn-outline open-tickets" type="button">Book</button>
+            </div>
+          </div>
+        </article>
+
+        <!-- 9 -->
+        <article class="movie-card" data-language="hollywood" data-title="Deadpool &amp; Wolverine" data-genre="Action · Comedy" data-language-label="English" data-runtime="2h 08m" data-cert="15+" data-rating="7.6" data-cinema="CinePulse Centaurus" data-silver="1800" data-gold="2400" data-recliner="3200">
+          <div class="poster">
+            <span class="poster-badge">Now showing</span>
+            <img src="images/deadpool-wolverine.jpg" alt="Deadpool and Wolverine film poster" loading="lazy" />
+          </div>
+          <div class="card-body">
+            <div class="card-title-row">
+              <h3>Deadpool &amp; Wolverine</h3>
+              <span class="rating">★ 7.6</span>
+            </div>
+            <p class="card-meta">English · Action · Comedy · 15+ · 2h 08m</p>
+            <ul class="shows">
+              <li>12:45 PM</li><li>3:45 PM</li><li>7:15 PM</li><li>10:30 PM</li>
+            </ul>
+            <div class="card-foot">
+              <span class="price">Rs 1,800 <small>onwards</small></span>
+              <button class="btn btn-small btn-outline open-tickets" type="button">Book</button>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <p class="empty-state" id="emptyState" hidden>No movies match that search — try another title or category.</p>
+    </section>
+
+    <!-- MORE FILMS -->
+    <section class="coming" id="more">
+      <div class="section-head">
+        <h2>Also showing at select cinemas</h2>
+        <p>A few more titles playing in Karachi, Lahore and Islamabad.</p>
+      </div>
+      <div class="coming-grid">
+        <article class="coming-card">
+          <img class="mini-poster" src="images/animal.jpg" alt="Animal film poster" loading="lazy" />
+          <div>
+            <span class="tag tag-in">Indian</span>
+            <h3>Animal</h3>
+            <p>Hindi · Crime drama · 3h 21m</p>
+            <span class="release">From Rs 1,400</span>
+          </div>
+        </article>
+        <article class="coming-card">
+          <img class="mini-poster" src="images/gladiator2.jpg" alt="Gladiator II film poster" loading="lazy" />
+          <div>
+            <span class="tag tag-hw">Hollywood</span>
+            <h3>Gladiator II</h3>
+            <p>English · Historical epic · 2h 28m</p>
+            <span class="release">From Rs 1,800</span>
+          </div>
+        </article>
+        <article class="coming-card">
+          <img class="mini-poster" src="images/inside-out-2.jpg" alt="Inside Out 2 film poster" loading="lazy" />
+          <div>
+            <span class="tag tag-hw">Hollywood</span>
+            <h3>Inside Out 2</h3>
+            <p>English · Animation · 1h 36m</p>
+            <span class="release">From Rs 1,600</span>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- HOW IT WORKS -->
+    <section class="how" id="how">
+      <div class="section-head">
+        <h2>How booking works</h2>
+        <p>Three steps, all in rupees. No printing.</p>
+      </div>
+      <ol class="steps">
+        <li>
+          <span class="step-num">01</span>
+          <h3>Pick your movie</h3>
+          <p>Filter by Pakistani, Indian or Hollywood films, then choose the show time that suits you.</p>
+        </li>
+        <li>
+          <span class="step-num">02</span>
+          <h3>Choose a seat class</h3>
+          <p>Silver, Gold or Recliner — the price in rupees updates as you pick and adjust the number of seats.</p>
+        </li>
+        <li>
+          <span class="step-num">03</span>
+          <h3>Pay and show the QR</h3>
+          <p>Pay by card, JazzCash or Easypaisa. Your e-ticket with a QR code arrives instantly.</p>
+        </li>
+      </ol>
+    </section>
+
+    <!-- FAQ -->
+    <section class="faq" id="faq">
+      <div class="section-head">
+        <h2>Questions</h2>
+        <p>Cinema booking, Pakistani-style.</p>
+      </div>
+      <div class="faq-list">
+        <details>
+          <summary>What do the seat classes mean?</summary>
+          <p><strong>Silver</strong> is standard seating, <strong>Gold</strong> is the middle rows with more legroom, and <strong>Recliner</strong> is the premium back rows with reclining seats and a side table. Prices differ per movie and cinema.</p>
+        </details>
+        <details>
+          <summary>How can I pay?</summary>
+          <p>Debit and credit cards, JazzCash, Easypaisa, and bank transfer. All amounts are charged in Pakistani rupees — there are no extra currency conversion charges.</p>
+        </details>
+        <details>
+          <summary>Can I cancel or change my tickets?</summary>
+          <p>Yes — cancel up to 3 hours before the show for a full refund to your wallet, or move to another show time of the same movie free of charge.</p>
+        </details>
+        <details>
+          <summary>Do children need a ticket?</summary>
+          <p>Children aged 3 and under can sit on a lap for free. Everyone aged 4 and above needs their own ticket. Films rated 15+ require ID at the door.</p>
+        </details>
+        <details>
+          <summary>Is food included?</summary>
+          <p>No, snacks are separate. You can pre-order a combo at checkout and collect it from the counter without queuing.</p>
+        </details>
+      </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="cta">
+      <h2>Friday night sorted.</h2>
+      <p>Get new releases and weekend offers in your inbox — no spam, just showtimes.</p>
+      <form class="newsletter" onsubmit="event.preventDefault(); this.reset(); showToast('You are on the list — enjoy the show!');">
+        <label class="sr-only" for="email">Email address</label>
+        <input id="email" type="email" placeholder="you@example.com" required />
+        <button class="btn btn-solid" type="submit">Sign me up</button>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-brand">
+      <span class="logo-mark" aria-hidden="true">✦</span>
+      <span class="logo-text">CINE<span class="logo-accent">PULSE</span></span>
+      <p>Movies, shows and seats — in rupees.</p>
+    </div>
+    <div class="footer-cols">
+      <div>
+        <h4>Movies</h4>
+        <a href="#movies">Now showing</a>
+        <a href="#more">More films</a>
+        <a href="#faq">Cinemas</a>
+      </div>
+      <div>
+        <h4>Help</h4>
+        <a href="#faq">FAQ</a>
+        <a href="#faq">Refunds</a>
+        <a href="#faq">Contact</a>
+      </div>
+      <div>
+        <h4>Follow</h4>
+        <a href="#top">Instagram</a>
+        <a href="#top">Facebook</a>
+        <a href="#top">WhatsApp</a>
+      </div>
+    </div>
+    <p class="footer-legal">© 2026 CinePulse. Demo booking site — posters are the studios' own artwork; showtimes and prices are examples.</p>
+  </footer>
+
+  <!-- TICKET MODAL -->
+  <div class="modal" id="ticketModal" hidden>
+    <div class="modal-backdrop" data-close></div>
+    <div class="modal-panel" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <button class="modal-close" data-close aria-label="Close">×</button>
+      <p class="card-kicker" id="modalKicker">Urdu · Drama</p>
+      <h3 id="modalTitle">Movie name</h3>
+      <p class="modal-meta" id="modalMeta">Cinema · Certificate</p>
+
+      <div class="field">
+        <span class="field-label">Choose a show</span>
+        <div class="show-options" id="showOptions" role="group" aria-label="Show time"></div>
+      </div>
+
+      <fieldset class="tiers">
+        <legend>Seat class</legend>
+        <label class="tier">
+          <input type="radio" name="tier" value="silver" data-label="Silver" checked />
+          <span class="tier-main"><strong>Silver</strong><small>Standard seating</small></span>
+          <span class="tier-price" data-price-for="silver">Rs 1,200</span>
+        </label>
+        <label class="tier">
+          <input type="radio" name="tier" value="gold" data-label="Gold" />
+          <span class="tier-main"><strong>Gold</strong><small>Middle rows, more legroom</small></span>
+          <span class="tier-price" data-price-for="gold">Rs 1,700</span>
+        </label>
+        <label class="tier">
+          <input type="radio" name="tier" value="recliner" data-label="Recliner" />
+          <span class="tier-main"><strong>Recliner</strong><small>Back rows, reclining seat</small></span>
+          <span class="tier-price" data-price-for="recliner">Rs 2,400</span>
+        </label>
+      </fieldset>
+
+      <div class="qty-row">
+        <span>Seats</span>
+        <div class="qty">
+          <button type="button" id="qtyMinus" aria-label="Fewer seats">−</button>
+          <output id="qtyValue">2</output>
+          <button type="button" id="qtyPlus" aria-label="More seats">+</button>
+        </div>
+      </div>
+
+      <div class="total-row">
+        <span>Total</span>
+        <strong id="totalValue">Rs 2,400</strong>
+      </div>
+
+      <button class="btn btn-solid btn-block" id="checkoutBtn">Pay Rs 2,400</button>
+      <p class="modal-fineprint">Demo checkout — no real payment is taken.</p>
+    </div>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>

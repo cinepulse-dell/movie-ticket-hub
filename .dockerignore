@@ -1,0 +1,10 @@
+.git
+.gitignore
+dist
+files
+node_modules
+*.png
+*.log
+sites.manifest.json
+worker.js
+README.md
