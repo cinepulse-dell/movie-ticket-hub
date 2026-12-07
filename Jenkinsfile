@@ -8,10 +8,10 @@ pipeline {
     }
 
     environment {
-        IMAGE_NAME = 'cinepulse-movie-hub'
+        IMAGE_NAME = 'cinepulse'
         IMAGE_TAG  = "${env.BUILD_NUMBER}"
         CONTAINER  = 'cinepulse-movie-hub'
-        HOST_PORT  = '8080'
+        HOST_PORT  = '80'
     }
 
     stages {
